@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Đi Đây • Góc hành khách</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <a href="index.html"><b>Đi Đây.</b></a>
+      <nav>
+        <a href="index.html#tours">Tìm tour</a><a href="index.html#compare">So sánh</a><a href="guide.html">Cẩm nang</a><a href="index.html#deals">Ưu đãi nhóm</a><a href="tools.html#help">Hỗ trợ</a>
+      </nav>
+      <details class="menu">
+        <summary>Tài khoản ▾</summary>
+        <div>
+          <strong>Khách · Bản thực hành</strong>
+          <a href="index.html#compare">Tour quan tâm</a><a href="guide.html">Cẩm nang du lịch</a><a href="tools.html#login">Đăng nhập / Đăng ký</a><a href="tools.html#profile">Thông tin hành khách</a>
+          <a href="index.html#tours">Đặt chỗ và thanh toán</a><a href="tools.html#history">Lịch sử giao dịch mẫu</a><a href="tools.html#refund">Hoàn tiền</a><a href="tools.html#alarm">Nhắc hẹn</a><a href="index.html#deals">Khuyến mãi</a>
+        </div>
+      </details>
+    </header>
+    <main>
+      <div class="tools">
+        <small>ĐI ĐÂY · CÔNG CỤ</small>
+        <h2>Góc hành khách</h2>
+        <p>
+          Mọi biểu mẫu chỉ để thực hành. Dữ liệu không được gửi hay lưu. Chỉ sử
+          dụng thông tin giả.
+        </p>
+        <article class="pad" id="login">
+          <h3>Tài khoản mẫu</h3>
+          <details>
+            <summary>Đăng nhập</summary>
+            <form action="#profile" autocomplete="off"><label>Email<input type="email" placeholder="an@example.com" required=""></label><label>Mật khẩu mẫu<input type="password" autocomplete="off" placeholder="Mật khẩu giả từ 6 ký tự" required="" minlength="6"></label><button class="btn dark">Xem hồ sơ mẫu</button>
+          </form></details>
+          <details>
+            <summary>Đăng ký</summary>
+            <form action="#profile" autocomplete="off"><label>Họ tên<input required="" pattern=".*\S.*"></label><label>Email<input type="email" required=""></label><button class="btn dark">Tiếp tục với hồ sơ mẫu</button>
+          </form></details>
+        </article>
+        <article class="pad" id="profile">
+          <h3>Thông tin hành khách</h3>
+          <p>Hồ sơ minh họa, không tạo tài khoản thật.</p>
+          <label>Họ tên<input value="Nguyễn Văn A"></label><label>Email<input value="an@example.com"></label><label>Số điện thoại<input type="tel" placeholder="Số điện thoại mẫu"></label>
+        </article>
+        <article id="history" class="pad">
+          <h3>Lịch sử giao dịch mẫu</h3>
+          <p>Ví dụ cố định, không đồng bộ với tour vừa chọn.</p>
+          <div class="day">
+            Hạ Long · 2 khách<br>Thanh toán −3.780.000 ₫<br>Hoàn tiền
+            +3.780.000 ₫
+          </div>
+          <a class="btn dark" href="index.html#tours">Chọn tour để thử thanh toán</a>
+        </article>
+        <article id="refund" class="pad">
+          <h3>Thanh toán và hoàn tiền</h3>
+          <p>
+            Chọn tour, nhập thông tin mẫu và xác nhận thanh toán. Ngay tại biên
+            nhận, chọn Yêu cầu hoàn tiền, chọn lý do rồi xác nhận. Hãy hoàn tất
+            trước khi rời trang.
+          </p>
+          <a class="btn dark" href="tour1.html#order">Thử với tour Hạ Long</a>
+        </article>
+        <article id="alarm" class="pad">
+          <h3>Nhắc hẹn mẫu</h3>
+          <p>Chọn thời gian để xem trước. Trang không gửi thông báo.</p>
+          <input type="datetime-local" aria-label="Thời gian nhắc">
+        </article>
+        <article id="help" class="pad">
+          <h3>Hỗ trợ</h3>
+          <details>
+            <summary>Cách nhận ưu đãi nhóm?</summary>
+            <p>
+              Chọn từ 4 khách để được giảm 5%, từ 6 khách giảm 10%, từ 10 khách
+              giảm 15%.
+            </p>
+          </details>
+          <details>
+            <summary>Có cần thanh toán thật?</summary>
+            <p>Không. Đây là trang thực hành HTML và CSS.</p>
+          </details>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div>
+        <b>Đi Đây.</b>
+        <p>Khám phá Việt Nam theo cách của bạn.</p>
+      </div>
+      <div>
+        <strong>Lên kế hoạch</strong><a href="index.html#tours">Tìm tour</a><a href="index.html#compare">So sánh tour</a><a href="guide.html">Cẩm nang</a>
+      </div>
+      <div>
+        <strong>Trợ giúp</strong><a href="tools.html#help">Câu hỏi thường gặp</a><a href="guide.html#policy">Điều kiện hủy</a><a href="tools.html#profile">Hồ sơ mẫu</a>
+      </div>
+      <p>
+        Đồ án website du lịch · Đi Đây<br>Giá và dịch vụ minh họa. Không nhận
+        đặt chỗ hay thanh toán thật.
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,1395 @@
+@import url("fonts/400.css");
+@import url("fonts/700.css");
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #faf9f4;
+  color: #113f38;
+  font:
+    16px/1.55 Arial,
+    sans-serif;
+}
+
+header,
+main,
+footer {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+header,
+nav,
+.row,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+header {
+  height: 80px;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+header b {
+  font: bold italic 32px Georgia;
+}
+nav {
+  gap: 32px;
+}
+
+button,
+input,
+select,
+.pill {
+  font: inherit;
+  padding: 11px 19px;
+  border: 1px solid #ddd;
+  border-radius: 28px;
+  background: white;
+  color: inherit;
+}
+
+button,
+.pill {
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover,
+.pill:hover {
+  filter: brightness(0.9);
+}
+
+.dark,
+.active {
+  background: #104b41;
+  color: white;
+  border-color: transparent;
+}
+
+section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 26px;
+  background: #236965;
+  color: white;
+  padding: 55px 6%;
+  min-height: 435px;
+}
+
+section img,
+section:after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+section:after {
+  content: "";
+  background:
+    linear-gradient(90deg, #062623df, transparent),
+    linear-gradient(0deg, #092e3266, transparent);
+  z-index: -1;
+}
+
+small {
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  margin: 0;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: clamp(52px, 7vw, 90px);
+  margin: 20px 0 30px;
+}
+em {
+  color: #ffda83;
+}
+.pill {
+  background: #ffd47a;
+  color: #143b31;
+  border: none;
+  display: inline-block;
+}
+
+#location {
+  position: absolute;
+  bottom: 26px;
+  right: 5%;
+  font-size: 14px;
+}
+
+#tours {
+  flex-wrap: wrap;
+  margin: 48px 0 24px;
+}
+h2 {
+  font-size: 36px;
+}
+#filters {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+#filters button {
+  font-size: 14px;
+  padding: 9px 13px;
+}
+
+#cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 18px;
+}
+
+article {
+  background: white;
+  border-radius: 19px;
+  overflow: hidden;
+  border: 1px solid #e0e6df;
+}
+
+article img {
+  width: 100%;
+  height: 190px;
+  display: block;
+  object-fit: cover;
+  background: #cee1da;
+}
+
+.info {
+  padding: 18px;
+}
+h3 {
+  font-size: 27px;
+}
+p {
+  color: #536964;
+  font-size: 15px;
+}
+article button {
+  padding: 7px 14px;
+}
+footer {
+  margin: 48px auto;
+  font-size: 14px;
+}
+
+dialog {
+  width: min(450px, 94%);
+  border: 0;
+  border-radius: 22px;
+  padding: 26px;
+  color: inherit;
+}
+dialog::backdrop {
+  background: #001c1bb0;
+}
+
+input,
+select {
+  width: 100%;
+  margin: 5px 0 14px;
+  border-radius: 12px;
+}
+form {
+  margin-top: 18px;
+}
+output {
+  display: block;
+  margin-bottom: 16px;
+  font-weight: bold;
+}
+
+@media (max-width: 650px) {
+  nav {
+    display: none;
+  }
+  section {
+    padding-top: 65px;
+  }
+  footer {
+    align-items: start;
+    flex-direction: column;
+  }
+  header {
+    height: 70px;
+  }
+}
+
+body,
+header b,
+h1,
+h2,
+h3 {
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-style: normal;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  letter-spacing: -0.04em;
+}
+em {
+  font-style: normal;
+}
+header b {
+  letter-spacing: -2px;
+}
+.actions,
+aside {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.actions button,
+nav {
+  font-size: 14px;
+}
+nav {
+  gap: 16px;
+}
+aside {
+  margin-top: 18px;
+  background: #e4eee6;
+  padding: 20px 3%;
+  border-radius: 18px;
+  justify-content: space-between;
+}
+aside b {
+  color: #085d46;
+  margin-left: 6px;
+}
+dialog {
+  width: min(510px, 95%);
+  max-height: 92dvh;
+}
+dialog h2 {
+  font-size: 26px;
+}
+dialog p,
+dialog label {
+  font-size: 14px;
+}
+dialog button {
+  padding: 9px 15px;
+}
+#error {
+  color: #ab3324;
+}
+#error:empty {
+  display: none;
+}
+output,
+.trip {
+  background: #edf4ef;
+  padding: 14px;
+  border-radius: 16px;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.trip {
+  margin-top: 14px;
+}
+.trip button {
+  margin: 10px 6px 0 0;
+  font-size: 14px;
+}
+.info p {
+  min-height: 48px;
+  font-size: 14px;
+}
+article .row {
+  gap: 4px;
+  font-size: 14px;
+}
+.info {
+  padding: 15px;
+}
+@media (max-width: 990px) {
+  nav {
+    display: none;
+  }
+  aside {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-size: 14px;
+  }
+}
+@media (max-width: 620px) {
+  header {
+    height: auto;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px 0;
+  }
+  .actions {
+    gap: 4px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .actions button,
+  #filters button {
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+  h1 {
+    font-size: clamp(36px, 10vw, 52px);
+  }
+  h2 {
+    font-size: 26px;
+  }
+  section {
+    min-height: 380px;
+    padding-top: 45px;
+  }
+  aside {
+    font-size: 12px;
+    padding: 14px 10px;
+  }
+  aside b {
+    margin: 0;
+  }
+  dialog {
+    padding: 18px;
+  }
+  input,
+  select {
+    font-size: 16px;
+    min-width: 0;
+  }
+}
+#next {
+  color: #104b41;
+  font:
+    700 22px Arial,
+    sans-serif;
+}
+#next:after {
+  content: "›";
+}
+.pill:after {
+  content: " ›";
+}
+.more,
+summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #116655;
+  font-size: 14px;
+}
+.more {
+  background: #eaf5ee;
+  border: none;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+}
+.cover {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-top: 14px;
+}
+.summary {
+  font-size: 14px;
+  margin: 8px 0 18px;
+  font-weight: 700;
+}
+.day {
+  border-left: 3px solid #e9b347;
+  padding-left: 15px;
+  margin: 18px 0;
+}
+.day b {
+  color: #116655;
+}
+.day p {
+  margin: 6px 0;
+  line-height: 1.6;
+}
+.day strong {
+  color: #163d34;
+  margin-right: 5px;
+}
+details {
+  white-space: normal;
+  margin: 12px 0;
+  background: #f5f8f5;
+  padding: 12px;
+  border-radius: 12px;
+}
+#choose {
+  width: 100%;
+}
+header {
+  position: relative;
+  z-index: 5;
+}
+.menu {
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+.menu summary,
+.btn {
+  background: #104b41;
+  color: white;
+  padding: 10px 17px;
+  border-radius: 30px;
+  cursor: pointer;
+  display: inline-block;
+  font-weight: 700;
+}
+.menu div {
+  position: absolute;
+  top: 52px;
+  right: 0;
+  width: min(298px, 90vw);
+  background: white;
+  box-shadow: 0 12px 40px #10362833;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.menu strong,
+.menu a {
+  display: block;
+  padding: 13px 22px;
+  font-size: 14px;
+}
+.menu strong {
+  background: #ffda83;
+}
+.menu a:hover,
+.more:hover,
+.tools article:target {
+  background: #e4eee6;
+}
+.more {
+  text-align: center;
+  display: block;
+}
+#filters label {
+  padding: 10px 14px;
+  border-radius: 30px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+#filters input,
+.step {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+#filters label:has(:checked) {
+  color: white;
+  background: #104b41;
+}
+#filters label:focus-within {
+  outline: 2px solid orange;
+}
+main:has(#r1:checked) article:not(.area1),
+main:has(#r2:checked) article:not(.area2),
+main:has(#r3:checked) article:not(.area3) {
+  display: none;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin: 20px 0;
+}
+.pad {
+  padding: 26px;
+}
+.route img {
+  height: 270px;
+}
+.pad h2,
+.pad h3 {
+  margin: 12px 0;
+}
+.pad label {
+  font-size: 14px;
+}
+.pad input,
+.pad select {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  padding: 10px;
+}
+.pad .btn {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+}
+.pad .btn:not(.dark) {
+  background: #e4eee6;
+  color: #104b41;
+}
+.notice,
+.hint {
+  font-size: 13px;
+}
+.hint {
+  color: #99510c;
+}
+.quote,
+.first,
+.payment,
+.success,
+.request,
+.finished,
+.receipt,
+.receipt span {
+  display: none;
+}
+#start:checked ~ .first,
+#pay:checked ~ .payment,
+#paid:checked ~ .success,
+#refund:checked ~ .request,
+#done:checked ~ .finished,
+#paid:checked ~ .receipt,
+#refund:checked ~ .receipt,
+#done:checked ~ .receipt {
+  display: block;
+}
+#order:has(:invalid) .go,
+#order:not(:has(:invalid)) .hint {
+  display: none;
+}
+#order:has(#method option:nth-child(1):checked) .m1,
+#order:has(#method option:nth-child(2):checked) .m2,
+#order:has(#method option:nth-child(3):checked) .m3 {
+  display: inline;
+}
+.quote {
+  background: #edf5ee;
+  border-radius: 16px;
+  padding: 16px;
+  margin: 16px 0;
+  font-size: 14px;
+}
+.quote div {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  padding: 5px 0;
+  flex-wrap: wrap;
+}
+.sum {
+  border-top: 1px solid #b4cdc1;
+  margin-top: 7px;
+  font-size: 16px;
+}
+h4 {
+  font-size: 21px;
+  margin: 14px 0;
+}
+.tools {
+  max-width: 680px;
+  margin: auto;
+}
+.tools article {
+  margin: 20px 0;
+}
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .pad {
+    padding: 17px;
+  }
+  .route img {
+    height: 200px;
+  }
+  .menu div {
+    right: 50%;
+    transform: translateX(50%);
+  }
+  header {
+    flex-direction: column;
+    height: auto;
+    gap: 8px;
+    padding: 14px 0;
+  }
+}
+#order:has(#qty option[value="1"]:checked) .q1 {
+  display: block;
+}
+#order:has(#qty option[value="2"]:checked) .q2 {
+  display: block;
+}
+#order:has(#qty option[value="3"]:checked) .q3 {
+  display: block;
+}
+#order:has(#qty option[value="4"]:checked) .q4 {
+  display: block;
+}
+#order:has(#qty option[value="5"]:checked) .q5 {
+  display: block;
+}
+#order:has(#qty option[value="6"]:checked) .q6 {
+  display: block;
+}
+#order:has(#qty option[value="7"]:checked) .q7 {
+  display: block;
+}
+#order:has(#qty option[value="8"]:checked) .q8 {
+  display: block;
+}
+#order:has(#qty option[value="9"]:checked) .q9 {
+  display: block;
+}
+#order:has(#qty option[value="10"]:checked) .q10 {
+  display: block;
+}
+#order:has(#qty option[value="11"]:checked) .q11 {
+  display: block;
+}
+#order:has(#qty option[value="12"]:checked) .q12 {
+  display: block;
+}
+#order:has(#qty option[value="13"]:checked) .q13 {
+  display: block;
+}
+#order:has(#qty option[value="14"]:checked) .q14 {
+  display: block;
+}
+#order:has(#qty option[value="15"]:checked) .q15 {
+  display: block;
+}
+#order:has(#qty option[value="16"]:checked) .q16 {
+  display: block;
+}
+#order:has(#qty option[value="17"]:checked) .q17 {
+  display: block;
+}
+#order:has(#qty option[value="18"]:checked) .q18 {
+  display: block;
+}
+#order:has(#qty option[value="19"]:checked) .q19 {
+  display: block;
+}
+#order:has(#qty option[value="20"]:checked) .q20 {
+  display: block;
+}
+main:has(#fav1:checked) .p1 {
+  display: block;
+}
+main:has(#fav2:checked) .p2 {
+  display: block;
+}
+main:has(#fav3:checked) .p3 {
+  display: block;
+}
+main:has(#fav4:checked) .p4 {
+  display: block;
+}
+main:has(#fav5:checked) .p5 {
+  display: block;
+}
+main:has(#fav6:checked) .p6 {
+  display: block;
+}
+main:has(#fav7:checked) .p7 {
+  display: block;
+}
+main:has(#fav8:checked) .p8 {
+  display: block;
+}
+main:has(#fav9:checked) .p9 {
+  display: block;
+}
+main:has(#fav10:checked) .p10 {
+  display: block;
+}
+main:has(#where option[value="1"]:checked) #cards article:not(.t1) {
+  display: none;
+}
+main:has(#where option[value="2"]:checked) #cards article:not(.t2) {
+  display: none;
+}
+main:has(#where option[value="3"]:checked) #cards article:not(.t3) {
+  display: none;
+}
+main:has(#where option[value="4"]:checked) #cards article:not(.t4) {
+  display: none;
+}
+main:has(#where option[value="5"]:checked) #cards article:not(.t5) {
+  display: none;
+}
+main:has(#where option[value="6"]:checked) #cards article:not(.t6) {
+  display: none;
+}
+main:has(#where option[value="7"]:checked) #cards article:not(.t7) {
+  display: none;
+}
+main:has(#where option[value="8"]:checked) #cards article:not(.t8) {
+  display: none;
+}
+main:has(#where option[value="9"]:checked) #cards article:not(.t9) {
+  display: none;
+}
+main:has(#where option[value="10"]:checked) #cards article:not(.t10) {
+  display: none;
+}
+main:has(#duration option[value="1"]:checked) #cards article:not(.d1) {
+  display: none;
+}
+main:has(#duration option[value="2"]:checked) #cards article:not(.d2) {
+  display: none;
+}
+main:has(#duration option[value="3"]:checked) #cards article:not(.d3) {
+  display: none;
+}
+main:has(#budget option[value="1"]:checked) #cards article:not(.b1) {
+  display: none;
+}
+main:has(#budget option[value="2"]:checked) #cards article:not(.b2) {
+  display: none;
+}
+main:has(#budget option[value="3"]:checked) #cards article:not(.b3) {
+  display: none;
+}
+main:has(#r0:checked, #r1:checked):has(
+    #where option:is([value="0"], [value="1"]):checked
+  ):has(#duration option:is([value="0"], [value="1"]):checked):has(
+    #budget option:is([value="0"], [value="1"]):checked
+  )
+  .empty,
+main:has(#r0:checked, #r2:checked):has(
+    #where option:is([value="0"], [value="2"]):checked
+  ):has(#duration option:is([value="0"], [value="2"]):checked):has(
+    #budget option:is([value="0"], [value="2"]):checked
+  )
+  .empty,
+main:has(#r0:checked, #r1:checked):has(
+    #where option:is([value="0"], [value="3"]):checked
+  ):has(#duration option:is([value="0"], [value="2"]):checked):has(
+    #budget option:is([value="0"], [value="2"]):checked
+  )
+  .empty,
+main:has(#r0:checked, #r3:checked):has(
+    #where option:is([value="0"], [value="4"]):checked
+  ):has(#duration option:is([value="0"], [value="3"]):checked):has(
+    #budget option:is([value="0"], [value="3"]):checked
+  )
+  .empty,
+main:has(#r0:checked, #r1:checked):has(
+    #where option:is([value="0"], [value="5"]):checked
+  ):has(#duration option:is([value="0"], [value="1"]):checked):has(
+    #budget option:is([value="0"], [value="1"]):checked
+  )
+  .empty,
+main:has(#r0:checked, #r2:checked):has(
+    #where option:is([value="0"], [value="6"]):checked
+  ):has(#duration option:is([value="0"], [value="2"]):checked):has(
+    #budget option:is([value="0"], [value="2"]):checked
+  )
+  .empty,
+main:has(#r0:checked, #r3:checked):has(
+    #where option:is([value="0"], [value="7"]):checked
+  ):has(#duration option:is([value="0"], [value="1"]):checked):has(
+    #budget option:is([value="0"], [value="1"]):checked
+  )
+  .empty,
+main:has(#r0:checked, #r1:checked):has(
+    #where option:is([value="0"], [value="8"]):checked
+  ):has(#duration option:is([value="0"], [value="3"]):checked):has(
+    #budget option:is([value="0"], [value="3"]):checked
+  )
+  .empty,
+main:has(#r0:checked, #r2:checked):has(
+    #where option:is([value="0"], [value="9"]):checked
+  ):has(#duration option:is([value="0"], [value="2"]):checked):has(
+    #budget option:is([value="0"], [value="2"]):checked
+  )
+  .empty,
+main:has(#r0:checked, #r2:checked):has(
+    #where option:is([value="0"], [value="10"]):checked
+  ):has(#duration option:is([value="0"], [value="2"]):checked):has(
+    #budget option:is([value="0"], [value="2"]):checked
+  )
+  .empty {
+  display: none;
+}
+body {
+  background: #f8faf7;
+  color: #113f38;
+}
+header,
+main,
+footer {
+  width: min(1200px, 92%);
+}
+header {
+  height: 85px;
+}
+header b,
+footer b {
+  font-size: 33px;
+  letter-spacing: -2px;
+}
+nav {
+  gap: 29px;
+  font-weight: 700;
+}
+nav a:hover,
+footer a:hover {
+  color: #bf6415;
+}
+.hero {
+  position: relative;
+  height: 475px;
+  border-radius: 26px;
+  overflow: hidden;
+  color: white;
+  background: #154d45;
+}
+.slide,
+.star input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.scene {
+  display: none;
+  position: absolute;
+  inset: 0;
+}
+.slide:checked + .scene {
+  display: block;
+}
+.scene img,
+.scene:after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.scene:after {
+  content: "";
+  background:
+    linear-gradient(90deg, #062925d9, #06292540 70%, #06292518),
+    linear-gradient(transparent 50%, #06292577);
+}
+.scene > div {
+  position: relative;
+  z-index: 1;
+  padding: 58px 6%;
+}
+.scene h1 {
+  font-size: clamp(54px, 6.5vw, 87px);
+  line-height: 1.1;
+  letter-spacing: -0.06em;
+  margin: 20px 0 26px;
+}
+.scene a {
+  border-bottom: 1px solid #ffffffa6;
+  padding-bottom: 5px;
+}
+.dots {
+  position: absolute;
+  right: 5%;
+  bottom: 94px;
+  display: flex;
+  gap: 10px;
+}
+.dots label {
+  font-size: 14px;
+  cursor: pointer;
+  padding: 8px 5px;
+  border-bottom: 2px solid #ffffff70;
+}
+.hero:has(#s1:checked) label:nth-child(1),
+.hero:has(#s2:checked) label:nth-child(2),
+.hero:has(#s3:checked) label:nth-child(3),
+.hero:has(#s4:checked) label:nth-child(4) {
+  color: #ffdb83;
+  border-color: #ffdb83;
+}
+#search {
+  position: relative;
+  margin: -59px auto 56px;
+  width: 91%;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1fr auto auto;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px #163c3217;
+  padding: 24px;
+}
+#search label {
+  font-size: 13px;
+  color: #566f67;
+  padding: 0 10px;
+  border-right: 1px solid #deeae5;
+}
+#search select {
+  padding: 4px 0;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #124c41;
+}
+#search button {
+  font-size: 13px;
+  border: none;
+  padding: 7px;
+}
+#search .btn {
+  background: #ffcd69;
+  color: #163b35;
+  padding: 15px 30px;
+  border-radius: 14px;
+}
+#tours,
+#compare,
+#deals,
+#order {
+  scroll-margin-top: 18px;
+}
+#tours small,
+.guide small,
+.story small,
+#compare small {
+  color: #267664;
+  font-size: 12px;
+}
+h2 {
+  margin: 8px 0;
+}
+#cards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 23px;
+}
+#cards article {
+  transition: box-shadow 0.2s;
+}
+#cards article:hover {
+  box-shadow: 0 14px 34px #153e3821;
+}
+.photo {
+  position: relative;
+  overflow: hidden;
+}
+.photo img {
+  height: 225px;
+  transition: transform 0.45s;
+}
+.photo:hover img {
+  transform: scale(1.05);
+}
+.photo > span,
+.star {
+  position: absolute;
+  top: 16px;
+  left: 15px;
+  background: white;
+  border-radius: 25px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: bold;
+}
+.star {
+  left: auto;
+  right: 15px;
+  padding: 0;
+  cursor: pointer;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  font: 26px Arial;
+  color: #12493d;
+}
+.star span:before {
+  content: "☆";
+}
+.star:has(:checked) span:before {
+  content: "★";
+  color: #ba6900;
+}
+.star:focus-within {
+  outline: 3px solid #ffcf72;
+}
+.info {
+  padding: 22px;
+}
+.info small {
+  letter-spacing: 0.05em;
+  font-size: 12px;
+  color: #37745f;
+}
+.info h3 {
+  margin-top: 6px;
+}
+.info p {
+  min-height: 0;
+  margin: 7px 0 20px;
+}
+.info .row {
+  border-top: 1px solid #e4eae8;
+  padding-top: 15px;
+  font-size: 13px;
+}
+.info strong {
+  font-size: 19px;
+}
+.btn:hover {
+  filter: brightness(0.93);
+}
+.empty,
+#compare,
+.guide {
+  margin: 45px auto;
+  padding: 28px;
+  border-radius: 20px;
+  background: #eaf2ec;
+}
+.float {
+  display: none;
+}
+main:has(.star input:checked) .float {
+  display: block;
+  position: fixed;
+  bottom: 18px;
+  right: 5%;
+  background: #ffcd69;
+  color: #10392e;
+  font-weight: bold;
+  padding: 14px 20px;
+  border-radius: 30px;
+  z-index: 3;
+  box-shadow: 0 3px 12px #10392e26;
+}
+.comparelist {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 15px;
+  margin-bottom: 16px;
+}
+.pick {
+  display: none;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  font-size: 14px;
+}
+.pick img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+.pick div {
+  padding: 16px;
+}
+.pick a,
+.pick label {
+  display: inline-block;
+  margin: 12px 12px 0 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+aside {
+  background: #ffdf96;
+}
+.story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  margin-top: 45px;
+}
+.story img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  max-height: 365px;
+}
+.story > div {
+  padding: 9%;
+}
+footer {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  border-top: 1px solid #ccdcd4;
+  padding: 35px 0 60px;
+  align-items: start;
+}
+footer a {
+  display: block;
+  margin-top: 10px;
+}
+footer p {
+  margin-top: 6px;
+  font-size: 14px;
+}
+.guide {
+  max-width: 820px;
+  margin: 20px auto;
+}
+.guide details {
+  padding: 20px;
+  background: white;
+}
+.guide summary {
+  font-size: 17px;
+}
+.facts {
+  padding: 18px;
+  background: #fff4d9;
+  border-radius: 15px;
+  font-size: 14px;
+  margin: 25px 0;
+}
+.mobile {
+  display: none !important;
+}
+@media (max-width: 1050px) {
+  #cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #search {
+    gap: 6px;
+    padding: 18px;
+  }
+  #search .btn {
+    padding: 12px;
+  }
+  nav {
+    gap: 12px;
+  }
+}
+@media (max-width: 990px) {
+  nav {
+    display: flex;
+    gap: 16px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 840px) {
+  header {
+    height: auto;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 0;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    overflow: auto;
+    white-space: nowrap;
+    justify-content: flex-start;
+    padding: 6px 0;
+  }
+  .menu div {
+    right: 0;
+    transform: none;
+  }
+  .hero {
+    height: 365px;
+  }
+  .scene > div {
+    padding-top: 34px;
+  }
+  .scene a {
+    font-size: 14px;
+  }
+  .dots {
+    bottom: 49px;
+  }
+  .scene h1 {
+    font-size: 52px;
+  }
+  #search {
+    grid-template-columns: 1fr 1fr;
+    margin: -32px auto 35px;
+    width: 94%;
+    gap: 12px;
+    padding: 18px;
+  }
+  #search label:first-child {
+    grid-column: span 2;
+  }
+  #search label {
+    padding: 0;
+    border: none;
+    min-width: 0;
+  }
+  #search select {
+    font-size: 14px;
+  }
+  #search .btn {
+    text-align: center;
+  }
+  footer {
+    grid-template-columns: 1fr 1fr;
+  }
+  .mobile {
+    display: block !important;
+  }
+}
+@media (max-width: 660px) {
+  #cards,
+  .story {
+    grid-template-columns: 1fr;
+  }
+  #filters label {
+    font-size: 12px;
+    padding: 9px;
+  }
+  #tours {
+    margin-top: 28px;
+  }
+  #compare,
+  .guide {
+    padding: 16px;
+  }
+  h2 {
+    font-size: 26px;
+  }
+  .scene h1 {
+    font-size: clamp(36px, 11vw, 50px);
+  }
+  .scene a {
+    font-size: 12px;
+  }
+  .hero {
+    height: 336px;
+  }
+  footer {
+    font-size: 13px;
+  }
+}
+@media print {
+  header,
+  footer,
+  #order,
+  .btn,
+  main > a {
+    display: none !important;
+  }
+  .layout {
+    display: block;
+  }
+  .route {
+    overflow: visible;
+  }
+  .day {
+    break-inside: avoid;
+  }
+  .route img {
+    height: 160px;
+  }
+}
+
+/* V6 – Đặt tour, đối soát và hoàn tiền */
+#order [hidden], #order em, #order .why span, .sum i, .lock {display:none}
+.track {display:flex; gap:6px; margin:18px 0}
+.track b {flex:1; border-top:4px solid #dce8e2; padding-top:7px; font-size:12px; color:#56716a}
+#start:checked ~ .track b:first-child,
+#pay:checked ~ .track b:nth-child(2),
+#order:has(:is(#paid,#refund,#done):checked) .track b:last-child {border-color:#e5a030;color:#104b41}
+#order input:not([type=checkbox]), #order select, #login button {width:100%}
+#order input:user-invalid {border-color:#ad3321}
+#order input:user-invalid + em {display:block;font:13px/1.4 Arial;color:#982810;margin:4px 0}
+#order .check {display:flex;gap:10px;align-items:flex-start;padding:14px 0;cursor:pointer}
+#order .check input {flex:none;width:19px;height:19px;accent-color:#104b41;margin:2px 0}
+#pay:checked ~ .info {display:block;pointer-events:none;interactivity:inert}
+#pay:checked ~ .info :is(p,details) {display:none}
+#pay:checked ~ .info label {display:grid;grid-template-columns:32% 68%;align-items:center;border-bottom:1px solid #dee7e0}
+#pay:checked ~ .info :is(input,select) {appearance:none;border:0;background:none;font-weight:bold;border-radius:0;padding:8px 0}
+.lock {border-radius:20px;background:#edf0ee;color:#49645e;text-align:center;padding:12px;font-size:14px}
+#order:has(:invalid) .lock-pay,
+#order:not(:has(#agree:checked)) .lock-paid,
+#order:is(:has(#reason option:first-child:checked),:not(:has(#cancel:checked))) .lock-done {display:block}
+#order:not(:has(#agree:checked)) [for=paid],
+#order:is(:has(#reason option:first-child:checked),:not(:has(#cancel:checked))) [for=done] {display:none}
+.sum i {font-style:normal;font-weight:bold}
+#order:has(:is(#start,#pay):checked) .sum i:first-child,
+#paid:checked ~ .quote .sum i:nth-child(2),
+#refund:checked ~ .quote .sum i:nth-child(3),
+#done:checked ~ .quote .sum i:last-child,
+#order:has(#reason option:nth-child(2):checked) .why .r2,
+#order:has(#reason option:nth-child(3):checked) .why .r3,
+#order:has(#reason option:nth-child(4):checked) .why .r4 {display:inline}
+.reset {background:none;border:0;text-decoration:underline;font-size:14px;margin:8px auto;display:block}
+#order .btn {cursor:pointer}
+#order :is(.success,.finished) h4 {color:#086451}
+
+/* V7 – Câu chuyện, hành lý và lựa chọn từng ngày */
+.route,.options,#order {min-width:0}
+.travel-story {line-height:1.8;color:#304c46;margin:0 0 24px}
+.packing {border:1px solid #c9dfd7;background:#f1f7f3;border-radius:18px;padding:14px 18px;margin:0 0 26px;min-width:0}
+.packing legend {font-size:19px;font-weight:bold;padding:0 7px}
+.packing p,.plan-note {font-size:14px;line-height:1.6;margin:0 0 12px}
+.packing label {display:flex;align-items:center;gap:12px;cursor:pointer;min-height:42px;padding:6px 0}
+.packing label+label {border-top:1px solid #d9e9df}
+.packing label input {width:19px;height:19px;margin:0;accent-color:#116655;flex:none}
+.packing input:checked+span {text-decoration:line-through;color:#526963}
+.packing strong {display:block;padding:10px 0;color:#116655}
+.packing:has(input:not(:checked)) strong,.other,.trip-choice,.trip-choice span+span {display:none}
+.options {padding:15px 0;border-bottom:1px solid #dde7df}
+.options label {display:flex;gap:15px;align-items:center;color:#116655;font-weight:bold}
+.options select {width:0;flex:1;margin:0;border-color:#c3dbd3;cursor:pointer}
+.options .day {margin:14px 0 0}
+.options:has(option:nth-child(2):checked) .usual {display:none}
+.options:has(option:nth-child(2):checked) .other {display:block;border-color:#12816a}
+#order:not(:has(#start:checked)) .trip-choice {display:block;padding:15px;border-radius:16px;background:#f8f5e9;margin:14px 0;font-size:14px}
+.trip-choice p {margin:6px 0}
+@media(max-width:600px){
+ .options label {display:block}
+ .options select {width:100%;margin-top:6px;font-size:16px}
+}
+main:has(#plan1 option:nth-child(2):checked) .pick1 span:first-child {display:none}
+main:has(#plan1 option:nth-child(2):checked) .pick1 span+span {display:inline}
+main:has(#plan2 option:nth-child(2):checked) .pick2 span:first-child {display:none}
+main:has(#plan2 option:nth-child(2):checked) .pick2 span+span {display:inline}
+main:has(#plan3 option:nth-child(2):checked) .pick3 span:first-child {display:none}
+main:has(#plan3 option:nth-child(2):checked) .pick3 span+span {display:inline}
+main:has(#plan4 option:nth-child(2):checked) .pick4 span:first-child {display:none}
+main:has(#plan4 option:nth-child(2):checked) .pick4 span+span {display:inline}
+/* Giữ nguyên lựa chọn sau khi xác nhận thanh toán. */
+main:has(#order :is(#paid,#refund,#done):checked) .options select {
+  interactivity:inert;
+  pointer-events:none;
+  appearance:none;
+  background:#f1f7f3;
+}
+main:has(#order :is(#paid,#refund,#done):checked) .plan-note::after {
+  content:" Lịch đã chốt. Chọn Làm lại từ đầu để tạo đơn khác.";
+  font-weight:bold;
+}

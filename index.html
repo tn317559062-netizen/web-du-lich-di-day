@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Đi Đây • Khám phá Việt Nam</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html"><b>Đi Đây.</b></a>
+      <nav>
+        <a href="index.html#tours">Tìm tour</a
+        ><a href="index.html#compare">So sánh</a
+        ><a href="guide.html">Cẩm nang</a
+        ><a href="index.html#deals">Ưu đãi nhóm</a
+        ><a href="tools.html#help">Hỗ trợ</a>
+      </nav>
+      <details class="menu">
+        <summary>Tài khoản ▾</summary>
+        <div>
+          <strong>Khách · Bản thực hành</strong>
+          <a href="index.html#compare">Tour quan tâm</a
+          ><a href="guide.html">Cẩm nang du lịch</a
+          ><a href="tools.html#login">Đăng nhập / Đăng ký</a
+          ><a href="tools.html#profile">Thông tin hành khách</a>
+          <a href="index.html#tours">Đặt chỗ và thanh toán</a
+          ><a href="tools.html#history">Lịch sử giao dịch mẫu</a
+          ><a href="tools.html#refund">Hoàn tiền</a
+          ><a href="tools.html#alarm">Nhắc hẹn</a
+          ><a href="index.html#deals">Khuyến mãi</a>
+        </div>
+      </details>
+    </header>
+    <main>
+      <div class="hero">
+        <input
+          class="slide"
+          type="radio"
+          name="slide"
+          aria-label="Hạ Long"
+          id="s1"
+          checked
+        />
+        <div class="scene">
+          <img src="0.jpg" alt="Hạ Long" />
+          <div>
+            <small>HÀNH TRÌNH VIỆT NAM &nbsp; / &nbsp; 01</small>
+            <h1>Một vòng<br /><em>Việt Nam.</em></h1>
+            <a href="tour1.html">Hạ Long · Du thuyền và chèo kayak ›</a>
+          </div>
+        </div>
+        <input
+          class="slide"
+          type="radio"
+          name="slide"
+          aria-label="Sa Pa"
+          id="s2"
+        />
+        <div class="scene">
+          <img src="2.jpg" alt="Sa Pa" />
+          <div>
+            <small>HÀNH TRÌNH VIỆT NAM &nbsp; / &nbsp; 02</small>
+            <h1>Lên vùng<br /><em>mây trắng.</em></h1>
+            <a href="tour3.html">Sa Pa · Đi bộ qua ruộng bậc thang ›</a>
+          </div>
+        </div>
+        <input
+          class="slide"
+          type="radio"
+          name="slide"
+          aria-label="Hội An"
+          id="s3"
+        />
+        <div class="scene">
+          <img src="1.jpg" alt="Hội An" />
+          <div>
+            <small>HÀNH TRÌNH VIỆT NAM &nbsp; / &nbsp; 03</small>
+            <h1>Ghé thăm<br /><em>phố Hội.</em></h1>
+            <a href="tour2.html">Hội An · Phố cổ và đêm đèn lồng ›</a>
+          </div>
+        </div>
+        <input
+          class="slide"
+          type="radio"
+          name="slide"
+          aria-label="Phú Quốc"
+          id="s4"
+        />
+        <div class="scene">
+          <img src="3.jpg" alt="Phú Quốc" />
+          <div>
+            <small>HÀNH TRÌNH VIỆT NAM &nbsp; / &nbsp; 04</small>
+            <h1>Về miền<br /><em>biển xanh.</em></h1>
+            <a href="tour4.html">Phú Quốc · Ngắm hoàng hôn trên đảo ›</a>
+          </div>
+        </div>
+        <div class="dots">
+          <label for="s1">01</label><label for="s2">02</label
+          ><label for="s3">03</label><label for="s4">04</label>
+        </div>
+      </div>
+      <form id="search">
+        <label
+          >Bạn muốn đi đâu?<select id="where">
+            <option value="0">Mọi điểm đến</option>
+            <option value="1">Hạ Long</option>
+            <option value="2">Hội An</option>
+            <option value="3">Sa Pa</option>
+            <option value="4">Phú Quốc</option>
+            <option value="5">Ninh Bình</option>
+            <option value="6">Đà Nẵng</option>
+            <option value="7">Cần Thơ</option>
+            <option value="8">Hà Giang</option>
+            <option value="9">Nha Trang</option>
+            <option value="10">Đà Lạt</option>
+          </select></label
+        ><label
+          >Thời gian<select id="duration">
+            <option value="0">Mọi thời lượng</option>
+            <option value="1">2 ngày 1 đêm</option>
+            <option value="2">3 ngày 2 đêm</option>
+            <option value="3">4 ngày 3 đêm</option>
+          </select></label
+        ><label
+          >Giá mỗi khách<select id="budget">
+            <option value="0">Mọi ngân sách</option>
+            <option value="1">Dưới 2 triệu</option>
+            <option value="2">2 đến 3 triệu</option>
+            <option value="3">Trên 3 triệu</option>
+          </select></label
+        ><a class="btn" href="#tours">Tìm tour</a
+        ><button type="reset">Đặt lại</button>
+      </form>
+      <div class="row" id="tours">
+        <div>
+          <small>KHÁM PHÁ BA MIỀN</small>
+          <h2>Chuyến đi dành cho bạn</h2>
+        </div>
+        <div id="filters">
+          <label
+            ><input
+              type="radio"
+              form="search"
+              name="region"
+              id="r0"
+              checked
+            />Tất cả</label
+          ><label
+            ><input type="radio" form="search" name="region" id="r1" />Miền
+            Bắc</label
+          ><label
+            ><input type="radio" form="search" name="region" id="r2" />Miền
+            Trung</label
+          ><label
+            ><input type="radio" form="search" name="region" id="r3" />Miền
+            Nam</label
+          >
+        </div>
+      </div>
+      <div id="cards">
+        <article class="area1 t1 d1 b1">
+          <div class="photo">
+            <a href="tour1.html"><img src="0.jpg" alt="Hạ Long" /></a
+            ><span>2 ngày 1 đêm</span
+            ><label class="star"
+              ><input
+                type="checkbox"
+                id="fav1"
+                aria-label="So sánh Hạ Long" /><span></span
+            ></label>
+          </div>
+          <div class="info">
+            <small>Miền Bắc · Biển đảo</small>
+            <h3><a href="tour1.html">Hạ Long</a></h3>
+            <p>Du thuyền và chèo kayak</p>
+            <div class="row">
+              <div><strong>1.890.000 ₫</strong><br />/ khách</div>
+              <a class="btn" href="tour1.html">Xem tour</a>
+            </div>
+          </div>
+        </article>
+        <article class="area2 t2 d2 b2">
+          <div class="photo">
+            <a href="tour2.html"><img src="1.jpg" alt="Hội An" /></a
+            ><span>3 ngày 2 đêm</span
+            ><label class="star"
+              ><input
+                type="checkbox"
+                id="fav2"
+                aria-label="So sánh Hội An" /><span></span
+            ></label>
+          </div>
+          <div class="info">
+            <small>Miền Trung · Văn hóa</small>
+            <h3><a href="tour2.html">Hội An</a></h3>
+            <p>Phố cổ và đêm đèn lồng</p>
+            <div class="row">
+              <div><strong>2.390.000 ₫</strong><br />/ khách</div>
+              <a class="btn" href="tour2.html">Xem tour</a>
+            </div>
+          </div>
+        </article>
+        <article class="area1 t3 d2 b2">
+          <div class="photo">
+            <a href="tour3.html"><img src="2.jpg" alt="Sa Pa" /></a
+            ><span>3 ngày 2 đêm</span
+            ><label class="star"
+              ><input
+                type="checkbox"
+                id="fav3"
+                aria-label="So sánh Sa Pa" /><span></span
+            ></label>
+          </div>
+          <div class="info">
+            <small>Miền Bắc · Núi rừng</small>
+            <h3><a href="tour3.html">Sa Pa</a></h3>
+            <p>Đi bộ qua ruộng bậc thang</p>
+            <div class="row">
+              <div><strong>2.690.000 ₫</strong><br />/ khách</div>
+              <a class="btn" href="tour3.html">Xem tour</a>
+            </div>
+          </div>
+        </article>
+        <article class="area3 t4 d3 b3">
+          <div class="photo">
+            <a href="tour4.html"><img src="3.jpg" alt="Phú Quốc" /></a
+            ><span>4 ngày 3 đêm</span
+            ><label class="star"
+              ><input
+                type="checkbox"
+                id="fav4"
+                aria-label="So sánh Phú Quốc" /><span></span
+            ></label>
+          </div>
+          <div class="info">
+            <small>Miền Nam · Biển đảo</small>
+            <h3><a href="tour4.html">Phú Quốc</a></h3>
+            <p>Ngắm hoàng hôn trên đảo</p>
+            <div class="row">
+              <div><strong>3.590.000 ₫</strong><br />/ khách</div>
+              <a class="btn" href="tour4.html">Xem tour</a>
+            </div>
+          </div>
+        </article>
+        <article class="area1 t5 d1 b1">
+          <div class="photo">
+            <a href="tour5.html"><img src="4.jpg" alt="Ninh Bình" /></a
+            ><span>2 ngày 1 đêm</span
+            ><label class="star"
+              ><input
+                type="checkbox"
+                id="fav5"
+                aria-label="So sánh Ninh Bình" /><span></span
+            ></label>
+          </div>
+          <div class="info">
+            <small>Miền Bắc · Núi rừng</small>
+            <h3><a href="tour5.html">Ninh Bình</a></h3>
+            <p>Thuyền qua Tràng An</p>
+            <div class="row">
+              <div><strong>1.650.000 ₫</strong><br />/ khách</div>
+              <a class="btn" href="tour5.html">Xem tour</a>
+            </div>
+          </div>
+        </article>
+        <article class="area2 t6 d2 b2">
+          <div class="photo">
+            <a href="tour6.html"><img src="5.jpg" alt="Đà Nẵng" /></a
+            ><span>3 ngày 2 đêm</span
+            ><label class="star"
+              ><input
+                type="checkbox"
+                id="fav6"
+                aria-label="So sánh Đà Nẵng" /><span></span
+            ></label>
+          </div>
+          <div class="info">
+            <small>Miền Trung · Biển đảo</small>
+            <h3><a href="tour6.html">Đà Nẵng</a></h3>
+            <p>Tham quan Cầu Vàng</p>
+            <div class="row">
+              <div><strong>2.850.000 ₫</strong><br />/ khách</div>
+              <a class="btn" href="tour6.html">Xem tour</a>
+            </div>
+          </div>
+        </article>
+        <article class="area3 t7 d1 b1">
+          <div class="photo">
+            <a href="tour7.html"><img src="7.jpg" alt="Cần Thơ" /></a
+            ><span>2 ngày 1 đêm</span
+            ><label class="star"
+              ><input
+                type="checkbox"
+                id="fav7"
+                aria-label="So sánh Cần Thơ" /><span></span
+            ></label>
+          </div>
+          <div class="info">
+            <small>Miền Nam · Văn hóa</small>
+            <h3><a href="tour7.html">Cần Thơ</a></h3>
+            <p>Chợ nổi Cái Răng</p>
+            <div class="row">
+              <div><strong>1.390.000 ₫</strong><br />/ khách</div>
+              <a class="btn" href="tour7.html">Xem tour</a>
+            </div>
+          </div>
+        </article>
+        <article class="area1 t8 d3 b3">
+          <div class="photo">
+            <a href="tour8.html"><img src="8.jpg" alt="Hà Giang" /></a
+            ><span>4 ngày 3 đêm</span
+            ><label class="star"
+              ><input
+                type="checkbox"
+                id="fav8"
+                aria-label="So sánh Hà Giang" /><span></span
+            ></label>
+          </div>
+          <div class="info">
+            <small>Miền Bắc · Núi rừng</small>
+            <h3><a href="tour8.html">Hà Giang</a></h3>
+            <p>Ngắm đèo Mã Pí Lèng</p>
+            <div class="row">
+              <div><strong>3.690.000 ₫</strong><br />/ khách</div>
+              <a class="btn" href="tour8.html">Xem tour</a>
+            </div>
+          </div>
+        </article>
+        <article class="area2 t9 d2 b2">
+          <div class="photo">
+            <a href="tour9.html"><img src="9.jpg" alt="Nha Trang" /></a
+            ><span>3 ngày 2 đêm</span
+            ><label class="star"
+              ><input
+                type="checkbox"
+                id="fav9"
+                aria-label="So sánh Nha Trang" /><span></span
+            ></label>
+          </div>
+          <div class="info">
+            <small>Miền Trung · Biển đảo</small>
+            <h3><a href="tour9.html">Nha Trang</a></h3>
+            <p>Dạo biển và khám phá đảo</p>
+            <div class="row">
+              <div><strong>2.490.000 ₫</strong><br />/ khách</div>
+              <a class="btn" href="tour9.html">Xem tour</a>
+            </div>
+          </div>
+        </article>
+        <article class="area2 t10 d2 b2">
+          <div class="photo">
+            <a href="tour10.html"><img src="10.jpg" alt="Đà Lạt" /></a
+            ><span>3 ngày 2 đêm</span
+            ><label class="star"
+              ><input
+                type="checkbox"
+                id="fav10"
+                aria-label="So sánh Đà Lạt" /><span></span
+            ></label>
+          </div>
+          <div class="info">
+            <small>Miền Trung · Núi rừng</small>
+            <h3><a href="tour10.html">Đà Lạt</a></h3>
+            <p>Dạo hồ Xuân Hương</p>
+            <div class="row">
+              <div><strong>2.190.000 ₫</strong><br />/ khách</div>
+              <a class="btn" href="tour10.html">Xem tour</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty">
+        Không có tour khớp với các tiêu chí.
+        <button form="search" type="reset">Xóa bộ lọc</button>
+      </div>
+      <a class="float" href="#compare">So sánh tour ↓</a>
+      <div id="compare">
+        <small>TOUR QUAN TÂM</small>
+        <h2>So sánh chuyến đi</h2>
+        <p>
+          Chọn dấu sao trên thẻ tour để xem các lựa chọn cạnh nhau. Danh sách
+          chỉ giữ trên trang này.
+        </p>
+        <div class="comparelist">
+          <div class="pick p1">
+            <img src="0.jpg" alt="" />
+            <div>
+              <b>Hạ Long</b> · 2 ngày 1 đêm<br />1.890.000 ₫ / khách<br />Du
+              thuyền và chèo kayak<br /><a href="tour1.html">Chi tiết ›</a>
+              <label for="fav1">Bỏ chọn</label>
+            </div>
+          </div>
+          <div class="pick p2">
+            <img src="1.jpg" alt="" />
+            <div>
+              <b>Hội An</b> · 3 ngày 2 đêm<br />2.390.000 ₫ / khách<br />Phố cổ
+              và đêm đèn lồng<br /><a href="tour2.html">Chi tiết ›</a>
+              <label for="fav2">Bỏ chọn</label>
+            </div>
+          </div>
+          <div class="pick p3">
+            <img src="2.jpg" alt="" />
+            <div>
+              <b>Sa Pa</b> · 3 ngày 2 đêm<br />2.690.000 ₫ / khách<br />Đi bộ
+              qua ruộng bậc thang<br /><a href="tour3.html">Chi tiết ›</a>
+              <label for="fav3">Bỏ chọn</label>
+            </div>
+          </div>
+          <div class="pick p4">
+            <img src="3.jpg" alt="" />
+            <div>
+              <b>Phú Quốc</b> · 4 ngày 3 đêm<br />3.590.000 ₫ / khách<br />Ngắm
+              hoàng hôn trên đảo<br /><a href="tour4.html">Chi tiết ›</a>
+              <label for="fav4">Bỏ chọn</label>
+            </div>
+          </div>
+          <div class="pick p5">
+            <img src="4.jpg" alt="" />
+            <div>
+              <b>Ninh Bình</b> · 2 ngày 1 đêm<br />1.650.000 ₫ / khách<br />Thuyền
+              qua Tràng An<br /><a href="tour5.html">Chi tiết ›</a>
+              <label for="fav5">Bỏ chọn</label>
+            </div>
+          </div>
+          <div class="pick p6">
+            <img src="5.jpg" alt="" />
+            <div>
+              <b>Đà Nẵng</b> · 3 ngày 2 đêm<br />2.850.000 ₫ / khách<br />Tham
+              quan Cầu Vàng<br /><a href="tour6.html">Chi tiết ›</a>
+              <label for="fav6">Bỏ chọn</label>
+            </div>
+          </div>
+          <div class="pick p7">
+            <img src="7.jpg" alt="" />
+            <div>
+              <b>Cần Thơ</b> · 2 ngày 1 đêm<br />1.390.000 ₫ / khách<br />Chợ
+              nổi Cái Răng<br /><a href="tour7.html">Chi tiết ›</a>
+              <label for="fav7">Bỏ chọn</label>
+            </div>
+          </div>
+          <div class="pick p8">
+            <img src="8.jpg" alt="" />
+            <div>
+              <b>Hà Giang</b> · 4 ngày 3 đêm<br />3.690.000 ₫ / khách<br />Ngắm
+              đèo Mã Pí Lèng<br /><a href="tour8.html">Chi tiết ›</a>
+              <label for="fav8">Bỏ chọn</label>
+            </div>
+          </div>
+          <div class="pick p9">
+            <img src="9.jpg" alt="" />
+            <div>
+              <b>Nha Trang</b> · 3 ngày 2 đêm<br />2.490.000 ₫ / khách<br />Dạo
+              biển và khám phá đảo<br /><a href="tour9.html">Chi tiết ›</a>
+              <label for="fav9">Bỏ chọn</label>
+            </div>
+          </div>
+          <div class="pick p10">
+            <img src="10.jpg" alt="" />
+            <div>
+              <b>Đà Lạt</b> · 3 ngày 2 đêm<br />2.190.000 ₫ / khách<br />Dạo hồ
+              Xuân Hương<br /><a href="tour10.html">Chi tiết ›</a>
+              <label for="fav10">Bỏ chọn</label>
+            </div>
+          </div>
+        </div>
+        <a href="#tours">↑ Chọn thêm tour</a>
+      </div>
+      <aside id="deals">
+        <strong>Đi đông, tiết kiệm hơn</strong><span>4–5 khách <b>−5%</b></span
+        ><span>6–9 khách <b>−10%</b></span
+        ><span>10–20 khách <b>−15%</b></span>
+      </aside>
+      <div class="story">
+        <img src="8.jpg" alt="Đèo Mã Pí Lèng" />
+        <div>
+          <small>CẨM NANG ĐI ĐÂY</small>
+          <h2>Trong ba lô có gì?</h2>
+          <p>
+            Từ đường núi ở Hà Giang đến một buổi chèo kayak trên vịnh, mỗi
+            chuyến đi cần một cách chuẩn bị riêng.
+          </p>
+          <a class="btn" href="guide.html">Xem cẩm nang</a>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div>
+        <b>Đi Đây.</b>
+        <p>Khám phá Việt Nam theo cách của bạn.</p>
+      </div>
+      <div>
+        <strong>Lên kế hoạch</strong><a href="index.html#tours">Tìm tour</a
+        ><a href="index.html#compare">So sánh tour</a
+        ><a href="guide.html">Cẩm nang</a>
+      </div>
+      <div>
+        <strong>Trợ giúp</strong><a href="tools.html#help">Câu hỏi thường gặp</a
+        ><a href="guide.html#policy">Điều kiện hủy</a
+        ><a href="tools.html#profile">Hồ sơ mẫu</a>
+      </div>
+      <p>
+        Đồ án website du lịch · Đi Đây<br />Giá và dịch vụ minh họa. Không nhận
+        đặt chỗ hay thanh toán thật.
+      </p>
+    </footer>
+  </body>
+</html>
